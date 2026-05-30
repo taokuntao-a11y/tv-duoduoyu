@@ -1,0 +1,10 @@
+# tv.duoduoyu.com — IPTV subscription file server
+# 部署在新加坡 VPS 43.134.90.177
+# 追加到 /etc/caddy/Caddyfile
+
+tv.duoduoyu.com {
+    root * /var/www/iptv
+    file_server
+    header Cache-Control "no-cache"
+    header Access-Control-Allow-Origin "*"
+}
